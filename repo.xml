@@ -11,7 +11,7 @@
     <prepare></prepare>
     <finish/>
     <!--todo: what does the password actually mean here? What is it used for? -->
-    <permissions user="packageservice" password="packageservice" group="packageservice" mode="rwxrwxr-x"/>
+    <permissions user="packageservice" group="packageservice" mode="rwxrwxr-x"/>
 
     <changelog>
         <change version="1.3.14">
