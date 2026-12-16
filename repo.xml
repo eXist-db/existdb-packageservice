@@ -14,6 +14,12 @@
     <permissions user="packageservice" group="packageservice" mode="rwxrwxr-x"/>
 
     <changelog>
+        <change version="1.3.15">
+            <ul xmlns="http://www.w3.org/1999/xhtml">
+                <li>Security: the packageservice account is created without a password. An account from an earlier version loses its published password on eXist-db 6.4.2 and later. On older versions change its password, or disable it.</li>
+                <li>Fixed: Packages with updates are sorted first - <a href="https://github.com/eXist-db/existdb-packageservice/pull/26">#26</a></li>
+            </ul>
+        </change>
         <change version="1.3.14">
             <ul xmlns="http://www.w3.org/1999/xhtml">
                 <li>Load packages over a secure connection by default - <a href="https://github.com/eXist-db/existdb-packageservice/pull/24">#24</a></li>
